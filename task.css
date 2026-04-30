@@ -8,7 +8,7 @@ body{
     display: flex;
     justify-content: space-between; 
     align-items: center;
-    padding: 19px 105px ;    
+    padding:  20px 100px ;    
 }
 .navbar a{
     text-decoration: none;
@@ -180,13 +180,17 @@ justify-content: space-between;
     font-weight: bold; 
 }
 .section-4{
-    padding: 50px 100px 50px 100px;
+    padding: 0px 0px ;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 50px
     ;
+}
+.section-4 img{
+    width: 100%;
+    height: 100%;
 }
 .section-4 h2{
     font-weight: 600px;
@@ -212,9 +216,9 @@ justify-content: space-between;
 .section-5{
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    
     background-color: #EFF5F9;
+    padding: 100px 50px;
 
 }
 .section-5 img{
@@ -222,9 +226,10 @@ justify-content: space-between;
 }
 .section-5 .container{
     display: flex;
+    justify-content: space-between;
     gap: 75px;
     padding-bottom: 80px;
-     padding: 100px 50px;
+     
 }
 .login{
     display: flex;
@@ -265,9 +270,9 @@ justify-content: space-between;
 }
 .last-section{
     display: flex;
-    justify-content:space-around;
+    justify-content:space-between;
     align-items: center;
-     padding:  100px 50px ;
+     padding:  20px 50px ;
 }
 .last-section img{
     width: 72px;
@@ -296,7 +301,7 @@ justify-content: space-between;
  footer{
     background-color: #EFF5F9;
     text-align: center;
-    padding: 38px 522px 39px 509px;
+   
  }
  footer p{
     font-size: 15px;
