@@ -1,0 +1,296 @@
+body{
+    margin: 0px;
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 19px 105px ;    
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.center{
+display: flex;   
+gap: 100px; 
+justify-content: space-between;
+}
+.button button{
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(34, 165, 209);
+    padding: 15px 10px;
+    color: white; 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;  
+}
+.logo img{
+    width: 72px;
+    height: 63px;
+}
+/* navbar end */
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 571px;
+    justify-content: center;
+    background-image:url("images/mumbai-skyline-skyscrapers-construction\ 1.png");
+    background-size: cover;
+}
+.main h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    font-weight: 700px;
+    max-width: 700px;;
+    font-size: 50px;
+
+}
+.main p{
+     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     max-width: 700px;
+     font-weight: 400px;
+     font-size: 15px;
+     color: white;
+     text-align: center;
+
+
+} 
+.main button{
+    border: 0;
+    padding:10px 20px;
+    background-color: white;
+    color:rgb(67, 67, 224);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.area-2{
+    display: flex;
+    gap: 89px;
+    justify-content: space-around;
+    padding: 100px 105px;
+}
+.worker-image {
+    width: 100%;
+    
+
+}
+.worker-image img {
+    width: 100%;
+}
+.About-us{
+    
+
+    width:100%;
+    
+}
+.About-us h2{
+    font-weight: 600px;
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+.About-us p{
+    font-weight: 400px;
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 150%;
+    max-width: 577px;
+}
+.About-us button{
+    border: 0;
+    padding:10px 20px 10px 20px;
+    background-color:#1692c7;
+    color:white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 10px;
+    font-weight: bold;
+
+}
+.section-3{
+    background-color: #EFF5F9; 
+       
+    
+}
+.section-3 h2{
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    font-weight: 600px;
+    font-size: 35px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    
+   
+}
+.area-3{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px 75px 102px 100px ;
+    /* background-color: #EFF5F9;  */
+    gap: 12px;
+    
+}
+.office,.General,.Services{
+    background-color: white;
+    width: 390px;
+    border-radius: 12px;
+    text-align: center;
+}
+.office p,.General p,.Services p{
+    line-height: 1.5;
+    font-size: 15px;
+    letter-spacing: 0%;
+    font-weight: 400px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.office h3,.General h3,.Services h3{
+    font-weight: 500px;
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+.office button,.General button,.Services button{
+        border: 0;
+    padding:10px 20px 10px 20px;
+    background-color:#1692c7;
+    color:white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 10px;
+    font-weight: bold; 
+}
+.section-4{
+    padding: 50px 75px 93px 105px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px
+    ;
+}
+.section-4 h2{
+    font-weight: 600px;
+    font-size: 35px;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #141414;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+;
+}
+.logo{
+    display: flex;
+    margin: 0;
+    width: 100%;
+    justify-content: space-evenly;
+    
+   
+}
+.logo img{
+    width: 100%;
+    object-fit: cover;
+}
+.section-5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #EFF5F9;
+}
+.section-5 .container{
+    display: flex;
+    gap: 75px;
+    padding-bottom: 80px;
+}
+.login{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 10px;
+    margin: 0;
+}
+.login input{
+    width:525px;
+    height: 60px;
+    border-radius: 15px;
+    border: none;
+}
+.login label{
+    font-size: 16px;
+    font-weight: 600px;
+    line-height: 100%;
+    letter-spacing: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+.section-5 h2{
+    font-weight: 600px;
+    font-size: 35px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+.section-5 button{
+         border: 0;
+    padding:10px 20px 10px 20px;
+    background-color:#1692c7;
+    color:white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 10px;
+    font-weight: bold; 
+    margin-top:36px;
+}
+.last-section{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+.last-section img{
+    width: 72px;
+    height: 63px;
+}
+
+.first > h2,.second > h2,.third >h2{
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 100%;
+    letter-spacing: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+
+}
+
+ .footer-list h2{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: normal;
+
+ }
+ footer{
+    background-color: #EFF5F9;
+    text-align: center;
+    padding: 38px 522px 39px 509px;
+ }
+ footer p{
+    font-size: 15px;
+    font-weight: 400;
+     line-height: 100%;
+    letter-spacing: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+ }
