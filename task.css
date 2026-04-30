@@ -76,7 +76,7 @@ justify-content: space-between;
     display: flex;
     gap: 89px;
     justify-content: space-around;
-    padding: 100px 105px;
+    padding: 100px 50px;
 }
 .worker-image {
     width: 100%;
@@ -138,14 +138,20 @@ justify-content: space-between;
 .area-3{
     display: flex;
     justify-content: space-evenly;
-    padding: 50px 75px 102px 100px ;
+    padding: 100px 50px;
     /* background-color: #EFF5F9;  */
     gap: 12px;
     
 }
+
+.office img,.General img ,.Services img{
+    width: 100%;
+
+}
+
 .office,.General,.Services{
     background-color: white;
-    width: 390px;
+    width: 100%;
     border-radius: 12px;
     text-align: center;
 }
@@ -174,7 +180,7 @@ justify-content: space-between;
     font-weight: bold; 
 }
 .section-4{
-    padding: 50px 75px 93px 105px;
+    padding: 50px 100px 50px 100px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -209,11 +215,16 @@ justify-content: space-between;
     justify-content: center;
     align-items: center;
     background-color: #EFF5F9;
+
+}
+.section-5 img{
+    width: 100%;
 }
 .section-5 .container{
     display: flex;
     gap: 75px;
     padding-bottom: 80px;
+     padding: 100px 50px;
 }
 .login{
     display: flex;
@@ -254,8 +265,9 @@ justify-content: space-between;
 }
 .last-section{
     display: flex;
-    justify-content:space-evenly;
+    justify-content:space-around;
     align-items: center;
+     padding:  100px 50px ;
 }
 .last-section img{
     width: 72px;
