@@ -138,7 +138,7 @@ justify-content: space-between;
 .area-3{
     display: flex;
     justify-content: space-evenly;
-    padding: 100px 50px;
+    padding: 0px 50px;
     /* background-color: #EFF5F9;  */
     gap: 12px;
     
